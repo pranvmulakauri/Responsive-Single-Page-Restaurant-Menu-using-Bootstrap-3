@@ -1,0 +1,194 @@
+/* ========================================
+   Module 3 Solution - Custom Styles
+   ======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* ----- Navbar Styles ----- */
+#header-nav {
+  background-color: #f0f0f0;
+  border-radius: 0;
+  border: 0;
+}
+
+.navbar-default {
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.navbar-brand {
+  color: #373737 !important;
+  font-size: 24px;
+  font-weight: bold;
+  padding-left: 15px;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: #000 !important;
+}
+
+/* Hamburger toggle button styling */
+.navbar-toggle {
+  border-color: #ddd;
+  background-color: #fff;
+}
+
+.navbar-toggle:hover,
+.navbar-toggle:focus {
+  background-color: #e8e8e8;
+}
+
+.navbar-toggle .icon-bar {
+  background-color: #373737;
+  height: 3px;
+}
+
+/* ----- Collapsed / Dropdown Menu ----- */
+#collapsable-nav {
+  background-color: #f6f6f6;
+  padding-bottom: 0;
+}
+
+#collapsable-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#collapsable-nav ul li {
+  text-align: center;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 0;
+}
+
+#collapsable-nav ul li:last-child {
+  border-bottom: 0;
+}
+
+#collapsable-nav ul li a {
+  color: #373737;
+  font-size: 17px;
+  font-weight: bold;
+  padding: 15px;
+  display: block;
+  text-decoration: none;
+}
+
+#collapsable-nav ul li a:hover {
+  background-color: #e8e8e8;
+  color: #000;
+}
+
+/* ----- Main Container ----- */
+main {
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+/* ----- Page Heading ----- */
+h1 {
+  text-align: center;
+  margin: 30px 0 30px 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: #373737;
+}
+
+/* ----- Menu Section Styling ----- */
+.menu-section {
+  background-color: #f5f5f5;
+  padding: 25px;
+  margin: 10px auto;
+  border: 1px solid #ddd;
+  min-height: 800px;
+}
+
+.menu-section h3 {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+  color: #373737;
+}
+
+.menu-section p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ----- Responsive Design ----- */
+/* Mobile View (xs) */
+@media (max-width: 767px) {
+  .navbar-header {
+    float: none;
+  }
+
+  .navbar-toggle {
+    display: block;
+  }
+
+  .navbar-collapse {
+    border-top: 1px solid #e5e5e5;
+  }
+
+  #collapsable-nav {
+    max-height: 0;
+    overflow: hidden;
+  }
+
+  #collapsable-nav.in {
+    max-height: none;
+  }
+
+  .menu-section {
+    min-height: 600px;
+  }
+}
+
+/* Tablet View (sm) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .navbar-header {
+    float: left;
+  }
+
+  .navbar-collapse {
+    display: none;
+  }
+
+  .menu-section {
+    min-height: 700px;
+  }
+}
+
+/* Desktop View (md and up) */
+@media (min-width: 992px) {
+  .navbar-header {
+    float: left;
+  }
+
+  .navbar-collapse {
+    display: none;
+  }
+
+  .navbar-nav {
+    display: none;
+  }
+
+  .menu-section {
+    min-height: 800px;
+  }
+}
+
+/* Row spacing */
+.row {
+  margin-bottom: 10px;
+}
